@@ -16,3 +16,4 @@
 - `npm i vite-plugin-pwa -D`. Add `public/icon-192.png`, `public/icon-512.png` and `public/hero.jpg` (your own photos and logo).
 - `src/App.tsx` replaces the routes list above. New: `/` Home, `/products` Catalogue, `/admin/products`.
 - No sample products are included. Add your real designs in `/admin/products`.
+ 
