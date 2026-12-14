@@ -17,3 +17,4 @@
 - `src/App.tsx` replaces the routes list above. New: `/` Home, `/products` Catalogue, `/admin/products`.
 - No sample products are included. Add your real designs in `/admin/products`.
  
+ 
